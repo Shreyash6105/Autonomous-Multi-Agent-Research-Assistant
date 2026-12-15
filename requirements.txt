@@ -1,0 +1,19 @@
+# Core LangChain & Legacy Agent Support (AgentExecutor + create_react_agent)
+langchain
+langchain-core
+langchain-community
+langchain-classic
+
+# Free-Tier LLM Providers (Gemini + Groq)
+langchain-google-genai
+langchain-groq
+langchain_huggingface
+
+# Tools: Tavily Search & BeautifulSoup Scraping
+tavily-python
+beautifulsoup4
+requests
+
+# Environment & Web UI
+python-dotenv
+streamlit
